@@ -1,0 +1,1677 @@
+[
+    {
+        "name_university": "universidad uniconmfacauca",
+        "descripcion": "lore",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Logo-unicomfacauca-2-1.png",
+        "Carreras": [
+            {
+                "nombre_carrera": "Administracion de empresas",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Administracion de empresas",
+                    "Sobre_carrera": ["Nuestro programa Administración de Empresas, siendo coherente con los propósitos de la Corporación Universitaria Comfacauca, busca formar Administradores que sean líderes éticos con una visión integral del entorno, capaces de gerenciar las organizaciones con responsabilidad social empresarial, mediante el aprendizaje autónomo, trabajo en equipo y motivación, íntegros en todas sus dimensiones humanas, profesionales, ciudadanas que les permitan integrarse exitosamente a su contexto local, regional, nacional y global." ]             },
+                    "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+            },
+            {
+                "nombre_carrera": "Comunicacion social y medios digitales",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Comunicacion social y medios digitales",
+                    "Sobre_carrera": ["Nuestro programa Comunicación Social y Medios Digitales tiene por misión, la formación de profesionales integrales, con sólidas bases conceptuales, teóricas, éticas, críticas y tecnológicas, para el liderazgo de procesos comunicativos efectivos, en contextos locales y globales, apoyados en tecnologías emergentes y nuevos medios."]                },
+                    "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+            },
+            {
+                "nombre_carrera": "Contaduría Pública",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Contaduría Pública",
+                    "Sobre_carrera": ["En Unicomfacauca formamos Contadores Públicos profesionales capaces de actuar localmente con visión global, observadores de las tendencias y políticas nacionales e internacionales, encontrándose a la vanguardia en procesos tecnológicos y técnicos propios de su formación, con alta capacidad de adaptación e innovación en diferentes escenarios económicos, sociales, culturales, políticos y ambientales, generador de soluciones pertinentes que aporten al desarrollo y crecimiento de su región y país." ]               },
+                    "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+                        
+
+            },
+            {
+                "nombre_carrera": "Derecho",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Derecho",
+                    "Sobre_carrera": ["Nuestro programa Derecho está comprometido con la formación integral de ciudadanos y profesionales competentes en la ciencia jurídica, que contribuyan a reconocer y solucionar conflictos derivados de la interacción social, económica, cultural y ambiental, propios de la convivencia humana, fundamentados en la excelencia, la primacía de los derechos humanos y la defensa de las instituciones democráticas." ]               },
+                    "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+
+            },
+            {
+                "nombre_carrera": "Ingeniería Agroambiental",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Ingeniería Agroambiental",
+                    "Sobre_carrera": ["Nuestra Ingeniería Agroambiental, es un programa de formación profesional en el área agropecuaria y ambiental, creado en el 2002 para responder a la necesidad de formar personal calificado para atender los procesos productivos (agrícolas y pecuarios) de la región, conservar y aprovechar sosteniblemente las condiciones ambientales y los recursos naturales de uno de los departamentos de mayor diversidad biológica y cultural del país.", "En sus dinámicas universitarias, conjuga dentro del área de ingeniería aplicada, las disciplinas agrícolas, pecuarias, ambientales, nuevas tecnologías e investigación, que permiten al profesional asimilar y combinar un amplio espectro de conocimientos en cuanto a la formulación, elaboración, desarrollo y seguimiento de proyectos en el área ambiental, agropecuaria y agroindustrial, con capacidad de trabajar activamente en proyectos interdisciplinarios."]                
+                },
+                "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+                
+
+            },
+            {
+                "nombre_carrera": "Ingeniería Civil",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Ingeniería Civil",
+                    "Sobre_carrera": [" - El/La Ingeniero(a) Civil de Unicomfacauca está pleno de habilidades y destrezas para:","Aplicar instrumentos básicos de la ingeniería, como el análisis estadístico, los modelos informáticos, los códigos y normas de diseño y los métodos de supervisión de proyectos.", "Aprender, evaluar y dominar las nuevas tecnologías con el fin de mejorar la efectividad y eficiencia individual y de la organización. ", "Colaborar en equipos tradicionales y virtuales de naturaleza interdisciplinar, interdisciplinar y multidisciplinar", "Liderar formulando y articulando mejoras ambientales, de infraestructuras y de otra índole y propiciar consensos aplicando la inclusión, la empatía, la compasión, la persuasión, la paciencia y el pensamiento crítico.", "Además El/La Ingeniero(a) Civil de Unicomfacauca posee actitudes conducentes a una práctica profesional efectiva, en tanto es:", "Creativo y emprendedor, lo que conduce a la identificación activa de posibilidades y oportunidades y la toma de acciones para desarrollarlas.", "Comprometido con la ética, metas personales y de la organización y equipos y organizaciones.", "Curioso, que es la base para el aprendizaje continuo, los nuevos planteamientos, el desarrollo de nuevas tecnologías o aplicaciones innovadores de tecnologías existentes y nuevas iniciativas.", "Honesto e íntegro.", "Optimista frente a los desafíos y proyectos, reconociendo la importancia de la visión, el compromiso, la planificación, la tenacidad, la flexibilidad y el trabajo en equipo.", "Respetuoso y tolerante de los derechos, valores, opiniones, propiedad, posesiones y sensibilidades de los demás.", "Minuciosos y auto disciplinado en la preservación de las implicaciones de seguridad, higiene y bienestar de la población en los proyectos."]
+                },
+                "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+
+            },
+            {
+                "nombre_carrera": "Ingeniería de sistemas",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Ingeniería de sistemas",
+                    "Sobre_carrera": ["En nuestro programa Ingeniería de Sistemas, Reacreditado en Alta Calidad por parte del Ministerio de Educación Nacional, preparamos profesionales íntegros con alto nivel de conocimientos en el desarrollo de soluciones tecnológicas de la información y la comunicación, formulando y dirigiendo la investigación aplicada que beneficie el desarrollo técnico, tecnológico y científico del sector productivo del país. También, estará preparado para trabajar eficientemente con los diferentes recursos informáticos que ofrece la sociedad del conocimiento."]                },
+                    "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+                    
+
+            },
+            {
+                "nombre_carrera": "Ingeniería Industrial",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Ingeniería Industrial",
+                    "Sobre_carrera": ["Nuestro programa Ingeniería Industrial forma Ingenieros competentes, críticos, líderes y emprendedores con responsabilidad social, quien genera, fomenta y ejecuta procesos de investigación, con amplio conocimiento científico, tecnológico y de innovación para el sector industrial. Para tal fin, su formación se enfatiza en las áreas de diseño, implementación, análisis, optimización, control y mejoramiento de los sistemas productivos de bienes y servicios, lo cual le permite aplicar en su ejercicio profesional criterios de sustentabilidad para contribuir al desarrollo socioeconómico del Cauca y el país."  ]              },
+                    "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+
+            },
+            {
+                "nombre_carrera": "Ingeniería Mecatrónica",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Ingeniería Mecatrónica",
+                    "Sobre_carrera": ["Nuestro programa Ingeniería Mecatrónica contribuirá en la comprensión y aplicación de los conocimientos de vanguardia en mecánica, electrónica, informática y control para diseñar, desarrollar y adaptar soluciones innovadoras con visión integral para satisfacer las NBI de la región Caucana, formando profesionales emprendedores que adaptan y apropian la tecnología emergente y la vinculan a los principios, valores y propósitos sociales de la corporación, aportando al desarrollo dinámico de los sectores productivos de la región Caucana."  ]              },
+                    "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+
+            },
+            {
+                "nombre_carrera": "Programa Marketing",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Marketing",
+                    "Sobre_carrera": ["El programa de Marketing en Unicomfacauca es una respuesta a las dinámicas del entorno digital, comercial y empresarial del Cauca y del país. Es por eso que está diseñado para formar profesionales con una visión integral del entorno comercial, capaces de comprender el comportamiento del consumidor, interpretar tendencias y desarrollar estrategias innovadoras que generen valor. Todo esto desde una perspectiva ética, colaborativa y con alto compromiso social, alineada a las necesidades del mercado actual y futuro."  ]              },
+                    "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+            },
+            {
+                "nombre_carrera": "Programa Tecnología Agroambiental",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Tecnología Agroambiental",
+                    "Sobre_carrera": ["El Tecnólogo Agroambiental podrá desenvolverse al interior de organizaciones públicas o privadas en las áreas agrícolas y pecuarias, de producción agroindustrial, gestión ambiental y conservación de recursos naturales, entre otras. En este sentido, podrá planear, diseñar, liderar y ejecutar programas de producción sostenible para unidades productivas agrícolas, pecuarias y ambientales. Asesorar, supervisar y ejecutar proyectos referentes al manejo y conservación de recursos naturales y la gestión ambiental.",
+                    "De igual manera, tendrá la capacidad de promover, gestionar y desarrollar actividades de tipo comunitario sostenible en áreas como: ciencias del suelo, producción agrícola y pecuaria, conservación de recursos hídricos, manejo integrado de cultivos, acuicultura y procesos agroindustriales. Así mismo podrá formular, gestionar y ejecutar proyectos de desarrollo sostenible, rurales y urbanos de cooperación nacional e internacional. Administrar empresas y proyectos agropecuarios que busquen aumentar los niveles de producción y la calidad de los productos y subproductos."]
+                
+                },
+                "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+                
+                
+            },
+            {
+                "nombre_carrera": "Tecnología en Gestión Gastronómica",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Tecnología en Gestión Gastronómica",
+                    "Sobre_carrera": ["Nuestro programa Tecnología de Gestión Gastronómica, acreditado en Alta Calidad por parte del Ministerio de Educación Nacional, está orientado a la formación integral, innovadora, emprendedora e investigativa de tecnólogos capaces de brindar servicios de calidad que atiendan a la demanda de la región en producción de alimentos, gestión y administración de hoteles y restaurantes, los cuales contribuyan al fortalecimiento de la industria gastronómica, del sector turístico, económico, social y cultural de la región y del país, a través del conocimiento científico, humanístico y tecnológico."  ]              },
+                    "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+
+            },
+            {
+                "nombre_carrera": "Trabajo Social",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Trabajo Social",
+                    "Sobre_carrera": ["El plan de formación del programa de Trabajo Social, responde a las tendencias para las ciencias sociales a nivel nacional e internacional, enfocado en las problemáticas y necesidades del departamento del Cauca; por ello los enfoques bajo los cuales se sustenta y fundamenta el currículo son: derechos humanos y diferencial, la interculturalidad y la construcción de paz.",
+                    "Durante el proceso de formación los estudiantes estarán en constante diálogo con otras ciencias a través de la interdisciplinariedad que media en la intervención social, contando con asignaturas que brindan los fundamentos teóricos, epistemológicos, investigativos y metodológicos para la intervención social.",
+                    "Además, este programa cuenta con un énfasis en: trabajo social en obras civiles, trabajo social ambiental y trabajo social en salud mental; siendo Unicomfacauca una institución pionera en estas áreas de intervención para el trabajo social.",
+                    "texto 2"]               
+                },
+                "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+
+            }
+            
+        ]
+    },
+    {
+        "name_university": "Fundación Universitaria De Popayán",
+        "descripcion": "lore",
+        "logo": "/fup-logo.svg",
+        "Carreras": [
+            {
+                "nombre_carrera": "Arquitectura",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Arquitectura",
+                    "Sobre_carrera": ["Nuestro programa de Arquitectura de la Fundación Universitaria de Popayán está concebido como un espacio de formación integral de personas en el ámbito del diseño, de la construcción, el urbanismo, el patrimonio y el paisajismo, capaces de responder a los retos propios del momento histórico y lugar en el que se desempeñen como profesionales éticos e idóneos.",
+                    "Nuestra misión es contribuir a la formación integral de personas profesionales en Arquitectura con capacidades para el trabajo en equipo que impulsen el crecimiento y mejora de la región, promuevan la proyección social y la investigación con estrategias que aporten al desarrollo sostenible de la región y del país, enmarcado en el conocimiento y aplicación de los valores morales y sociales de convivencia y respeto sobre la base del ejercicio profesional ético."],
+                    "perfil_profecional": ["El Ingeniero de Sistemas de la Fundación Universitaria de Popayán es un profesional capaz de desempeñarse desde cualquier parte del mundo, con equipos interdisciplinarios y para clientes en todas las áreas, siendo profesionales que lideran los procesos de transformación digital, plantean soluciones estratégicas acordes a las necesidades del mercado actual y se adaptan a los avances tecnológicos. Además, puede asumir múltiples roles como Gestor de proyectos informáticos, Analista de sistemas informáticos, Desarrollador de aplicaciones, Administrador de bases de datos, Implantador de aplicaciones y muchos más. Puede llevar a cabo procesos de investigación para generar conocimiento, emprendimiento e innovación, desde la academia o la industria, y acceder programas de Posgrado en cualquier parte del mundo."]
+                }, 
+                "planEstudios": [
+                        {
+                            "numeroSemestre":"1",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "hola", "creditos": "3"},
+                                {"nombre": "introduccion a lol", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        },
+                        {
+                            "numeroSemestre":"2",
+                            "materias": [
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"},
+                                {"nombre": "Fundamentos de la matetica", "creditos": "3"}
+                            ]
+                        }
+                    ]
+            },
+            {
+                "nombre_carrera": "Ingeniería de Sistemas",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Ingeniería de Sistemas",
+                    "Sobre_carrera": ["Formar ingenieros de sistemas integrales con responsabilidad social, capaces de proponer soluciones informáticas desde la perspectiva de ingeniería de software en los diferentes contextos internacional, regional, nacional y local en el marco de la innovación y el emprendimiento.,"]
+                }
+            },
+            {
+                "nombre_carrera": "Ingeniería Industrial",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Ingeniería Industrial",
+                    "Sobre_carrera": ["Somos el único programa en la región que cuenta con un semestre dedicado exclusivamente a la práctica empresarial, garantizando así, que los estudiantes al momento de graduarse cuenten con una experiencia certificada generada bajo el acompañamiento de un profesional experto en calidad de tutor académico.",
+                    "La Ingeniería Industrial se presenta como herramienta en la resolución de las situaciones que traen consigo los desafíos de la sociedad en el área de procesos industriales y productividad, sistemas de gestión, ciencia y tecnología a nivel global; contribuyendo en la gestión de la innovación en la industria, mejorando la competitividad que haceparte del proceso de globalización."]
+                }
+            },
+            {
+                "nombre_carrera": "Licenciatura en Educación Artística y Cultural",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Licenciatura en Educación Artística y Cultural",
+                    "Sobre_carrera": ["La Licenciatura en Educación Artística y Cultural se presenta como el primer programa en educación de la FUP que pretende, contribuir de manera responsable a la formación de maestros que posicionen procesos relevantes en contextos relacionados con educación, arte y cultura, con gran impacto en la comunidad, y así mismo, ofrecer a la población del suroccidente colombiano, el espacio idóneo, que apunte a la formación integral de futuros docentes."]
+                }
+            },
+            {
+                "nombre_carrera": "Comunicación Social - Virtual",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Comunicación Social - Virtual",
+                    "Sobre_carrera": ["El Programa de Comunicación Social en modalidad virtual que ofrece la FUP busca contribuir al desarrollo de la región y el país formando profesionales integrales, con un alto sentido de la ética y la responsabilidad social, comprometidos con su tiempo y su territorio, con una sólida formación teórica y metodológica para aportar desde su disciplina al diálogo entre distintos actores sociales y la solución pacífica y dialogada de los conflictos, unos profesionales capaces analizar, interpretar y comprender diversos procesos  sociales, políticos y culturales, actuar como mediador en procesos participativos de innovación, desarrollo y cambio social, e integrarse de manera creativa en entornos digitales de la comunicación mediante la generación y gestión de contenidos."]
+                }
+            },
+            {
+                "nombre_carrera": "Comunicación Social",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Comunicación Social",
+                    "Sobre_carrera": ["El programa de Comunicación Social de la FUP, pretende formar profesionales en Comunicación Social que comprendan, produzcan y socialicen contenidos comunicacionales en los contextos y realidades humanas desde la innovación y el pensamiento crítico a través de la gestión y la mediación en procesos participativos, de desarrollo y cambio social como respuesta integral a la transformación de la región, mediante su ejercicio responsable y ético."]
+                }
+            },
+            {
+                "nombre_carrera": "Derecho",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Derecho",
+                    "Sobre_carrera": ["Nuestra misión es formar profesionales competentes para contribuir con el desarrollo social de la región y del país, teniendo en cuenta la situación política, jurídica y social del país, a raíz de los retos que plantea el fenómeno de la globalización, e igualmente aquellos derivados del rompimiento del tejido social que ha dado lugar a desigualdades e injusticias en nuestra sociedad."]
+                }
+            },
+            {
+                "nombre_carrera": "Psicología",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Psicología",
+                    "Sobre_carrera": ["Nuestro programa de Psicología es líder en los procesos de formación, investigación y proyección social, buscando generar en sus estudiantes un pensamiento crítico, proactivo y propositivo en todos los temas relacionados con la construcción de modelos teóricos y aplicados de la psicología. Logrando garantizar la sostenibilidad y la proyección profesional de sus egresados como representantes éticos, morales y científicos de los postulados clínicos, educativos, sociales propios de la psicología. Así mismo, en nuestras materias electivas atendemos y propendemos por la formación en los avances en la disciplina y los modelos de interacción e identidad científica de nuestro psicólogo FUP."]
+                }
+            },
+            {
+                "nombre_carrera": "Trabajo Social",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Trabajo Social",
+                    "Sobre_carrera": ["Con nuestro programa Trabajo Social, formamos integralmente profesionales capaces de afrontar las problemáticas sociales y sus implicaciones en los contextos locales, regionales y nacionales para poder brindar, estructurar y gestionar estrategias efectivas para el mejoramiento de las condiciones de vida de la población afectada.",
+                    "El currículo pretende desarrollar profesionales de alta calidad comprometidos con su entorno, basados en los principios de ética, integración teórico/práctica, interdisciplinariedad, flexibilidad, cultura investigativa e identidad profesional."]
+                }
+            },
+            {
+                "nombre_carrera": "Contaduría Pública",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Contaduría Pública",
+                    "Sobre_carrera": ["Nuestro programa de Contaduría Pública enfatiza en aspectos propios y relacionados con la gerencia financiera y en procesos de desarrollo y socialización de conocimientos en las áreas básica, profesional y socio-humanística.",
+                    "Con nuestro currículo se busca el desarrollo y fortalecimiento de habilidades que le permiten al profesional de la Contaduría Pública hacer planteamientos y dar soluciones a problemas complejos, fomentando el trabajo en equipo, la flexibilidad, el pensamiento y actitud crítica, así como el desarrollo de habilidades en comunicación oral y escrita."]
+                }
+            },
+            {
+                "nombre_carrera": "Administración de Empresas",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Administración de Empresas",
+                    "Sobre_carrera": ["Nuestro programa Administración de Empresas está soportado por un currículo que da respuesta a las nuevas tendencias del mercado globalizado, que exige la gestión de organizaciones dinámicas abiertas y competitivas, donde la innovación, el emprendimiento, la investigación y el cambio son paradigmas de competitividad."]
+                }
+            },
+            {
+                "nombre_carrera": "Administración de Empresas Agropecuarias",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Administración de Empresas Agropecuarias",
+                    "Sobre_carrera": ["Nuestro programa se caracteriza por la formación en el componente de organizaciones agropecuarias, con preferencia por la identificación de ideas y oportunidades de negocios, la formulación y evaluación de proyectos productivos en diversas organizaciones sociales representativas de la región y el liderazgo en Organizaciones de base, Asociaciones de Cabildos, comunidades negras y comunidades campesinas."]
+                }
+            },
+            {
+                "nombre_carrera": "Ingeniería Agroecológica",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Ingeniería Agroecológica",
+                    "Sobre_carrera": ["El programa Ingeniería Agroecológica se convierte en una alternativa en el marco de programas ambientales y de producción de alimentos, ya que es base y fundamento para generar un proceso de cambios a nivel cultural hacia una mejor sociedad, a través de la implementación de acciones que permitan mitigar el calentamiento global, concienciación para el consumo de alimentos orgánicos y locales, implementación de sistemas productivos sustentables, aprovechamiento máximo de los productos locales, búsqueda de alternativas para plaguicidas, insecticidas y abonos químicos, interés en desarrollo de empresas agrícolas sustentables y en innovación, y desarrollo de nuevas tendencias agrícolas sustentables como la agricultura urbana."]
+                }
+            },
+            {
+                "nombre_carrera": "Ecología",
+                "url": "https://webevolmind.b-cdn.net/wp-content/uploads/2019/07/%C2%BFPor-que-es-util-la-imagen-como-recurso-educativo.webp",
+                "informacion_carrera": {
+                    "nombre_carrera": "Ecología",
+                    "Sobre_carrera": ["Desde nuestro programa Ecología formamos profesionales que se desempeñen en la sociedad como seres analíticos, propositivos, competitivos y responsables en la orientación y toma de decisiones en materia ambiental de la región y el país. En correspondencia con un rol transformador como agente dinámico de las nuevas sociedades del conocimiento, nuestros Ecólogos aplican a los contextos socioambientales del territorio, el sustento conceptual adquirido en su formación."]
+                }
+            }
+
+        ]
+    }
+]

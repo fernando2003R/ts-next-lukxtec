@@ -1,0 +1,13 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shippingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10B981;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="16" width="28" height="16" rx="2" fill="url(#shippingGradient)"/>
+  <circle cx="12" cy="36" r="4" fill="#374151"/>
+  <circle cx="32" cy="36" r="4" fill="#374151"/>
+  <path d="M32 16 L40 20 L40 28 L32 32 Z" fill="url(#shippingGradient)"/>
+  <path d="M8 12 L24 12 M8 8 L20 8" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+</svg>
