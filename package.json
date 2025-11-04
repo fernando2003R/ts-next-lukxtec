@@ -16,7 +16,8 @@
     "react-confetti": "^6.4.0",
     "react-dom": "^19.0.0",
     "react-redux": "^9.2.0",
-    "react-use": "^17.6.0"
+    "react-use": "^17.6.0",
+    "@vercel/analytics": "^1.3.2"
   },
   "devDependencies": {
     "@expry/basic": "^1.0.0",

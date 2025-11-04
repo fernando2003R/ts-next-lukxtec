@@ -5,6 +5,7 @@ import Footer from "@/components/navigation/Footer.js";
 import ReduxProvider from "@/redux/Provider";
 import DebugNavigationInterceptor from "@/components/DebugNavigationInterceptor";
 import AuthGate from "@/components/auth/AuthGate";
+import { Analytics } from "@vercel/analytics/react";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Navbar />
           <ReduxProvider>{children}</ReduxProvider>
           <Footer />
+          <Analytics />
         </AuthGate>
       </body>
     </html>
